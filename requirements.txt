@@ -1,0 +1,7 @@
+# Requirements for Background Removal Script
+# Install with: pip install -r requirements.txt
+
+rembg==2.0.59
+Pillow>=10.0.0
+tqdm>=4.66.0
+onnxruntime>=1.16.0
